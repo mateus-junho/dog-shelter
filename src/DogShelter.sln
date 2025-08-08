@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DogShelter.WebApi", "DogShelter.WebApi\DogShelter.WebApi.csproj", "{547B5DC1-4EDC-4C8B-89E0-2ECACAE311D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DogShelter.Domain", "DogShelter.Domain\DogShelter.Domain.csproj", "{4B2C2308-ABDC-40E5-B5CB-5A26F1197479}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DogShelter.Application", "DogShelter.Application\DogShelter.Application.csproj", "{26AC0256-4482-4A3D-949E-1D425B699603}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DogShelter.Data", "DogShelter.Data\DogShelter.Data.csproj", "{6DF630DC-E6AB-4307-BACE-E11610B576B0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DogShelter.Data.Gateway", "DogShelter.Data.Gateway\DogShelter.Data.Gateway.csproj", "{BAD75257-DAEE-4D4A-AF1A-8A2AD83DDD7C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{547B5DC1-4EDC-4C8B-89E0-2ECACAE311D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{547B5DC1-4EDC-4C8B-89E0-2ECACAE311D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{547B5DC1-4EDC-4C8B-89E0-2ECACAE311D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{547B5DC1-4EDC-4C8B-89E0-2ECACAE311D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B2C2308-ABDC-40E5-B5CB-5A26F1197479}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B2C2308-ABDC-40E5-B5CB-5A26F1197479}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B2C2308-ABDC-40E5-B5CB-5A26F1197479}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B2C2308-ABDC-40E5-B5CB-5A26F1197479}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26AC0256-4482-4A3D-949E-1D425B699603}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26AC0256-4482-4A3D-949E-1D425B699603}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26AC0256-4482-4A3D-949E-1D425B699603}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26AC0256-4482-4A3D-949E-1D425B699603}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6DF630DC-E6AB-4307-BACE-E11610B576B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6DF630DC-E6AB-4307-BACE-E11610B576B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6DF630DC-E6AB-4307-BACE-E11610B576B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6DF630DC-E6AB-4307-BACE-E11610B576B0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BAD75257-DAEE-4D4A-AF1A-8A2AD83DDD7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAD75257-DAEE-4D4A-AF1A-8A2AD83DDD7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAD75257-DAEE-4D4A-AF1A-8A2AD83DDD7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAD75257-DAEE-4D4A-AF1A-8A2AD83DDD7C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D179B158-CDC9-4366-BAC6-D9EBBA342D82}
+	EndGlobalSection
+EndGlobal
