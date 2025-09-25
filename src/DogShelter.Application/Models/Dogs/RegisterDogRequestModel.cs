@@ -5,9 +5,9 @@ namespace DogShelter.Application.Models.Dogs
     public class RegisterDogRequestModel
     {
         [Required]
-        public string name { get; set; }
+        public string name { get; init; }
 
         [Required]
-        public string breed { get; set; }
+        public string breed { get; init; }
     }
 }

@@ -13,7 +13,6 @@ internal static class BreedMapper
         }
 
         return new Breed(
-            breedResponse.Id,
             breedResponse.Name,
             breedResponse.Height.Metric,
             breedResponse.Temperament?.Split(",").Select(t => t.Trim()).ToList());

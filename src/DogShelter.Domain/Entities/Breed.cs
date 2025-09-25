@@ -2,15 +2,13 @@
 
 namespace DogShelter.Domain.Entities;
 
-public class Breed(int id, string name, string heightRange, IReadOnlyCollection<string>? temperament)
+public class Breed(string name, string heightRange, IReadOnlyCollection<string>? temperament)
 {
-    public int Id { get; private set; } = id;
+    public string Name { get; init; } = name;
 
-    public string Name { get; private set; } = name;
+    public string HeightRange { get; init; } = heightRange;
 
-    public string HeightRange { get; private set; } = heightRange;
-
-    public IReadOnlyCollection<string> Temperament { get; private set; } = temperament ?? new List<string>();
+    public IReadOnlyCollection<string> Temperament { get; init; } = temperament ?? new List<string>();
 
     public int GetAverageHeight()
     {
