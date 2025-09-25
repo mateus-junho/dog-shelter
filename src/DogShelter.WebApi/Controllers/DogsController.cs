@@ -10,7 +10,7 @@ namespace DogShelter.WebApi.Controllers;
 [ApiController]
 [Route("[controller]")]
 [ApiConventionType(typeof(DefaultApiConventions))]
-public class DogsController(IDogService dogService) : ControllerBase
+public class DogsController(IDogService dogService, ILogger<DogsController> logger) : ControllerBase
 {
 
     [HttpPost]
@@ -32,12 +32,12 @@ public class DogsController(IDogService dogService) : ControllerBase
         }
         catch(ArgumentException ex)
         {
-            return BadRequest(ex.Message); // return specific error message
+            return BadRequest(ex.Message);
         }
         catch (Exception ex)
         {
-            // Log the exception here
-            return StatusCode((int)HttpStatusCode.InternalServerError, "An unexpected error occurred.");
+            logger.LogError(ex, "An unexpected error occurred while registering a dog.");
+            return StatusCode((int)HttpStatusCode.InternalServerError, "Something went wrong.");
         }
     }
 
@@ -47,8 +47,8 @@ public class DogsController(IDogService dogService) : ControllerBase
     [ProducesResponseType((int)HttpStatusCode.InternalServerError)]
     public async Task<IActionResult> GetDog([FromQuery] DogSize? size, [FromQuery] string? breed, [FromQuery] IReadOnlyCollection<string>? temperaments)
     {
-        //try
-        //{
+        try
+        {
             temperaments ??= new List<string>();
             var dogs = await dogService.GetDogs(size, breed, temperaments);
 
@@ -58,11 +58,11 @@ public class DogsController(IDogService dogService) : ControllerBase
             }
 
             return Ok(dogs);
-        //}
-        //catch (Exception ex)
-        //{
-        //    // Log the exception here
-        //    return StatusCode((int)HttpStatusCode.InternalServerError, "An unexpected error occurred.");
-        //}
+        }
+        catch (Exception ex)
+        {
+            logger.LogError(ex, "An unexpected error occurred while retrieving dogs.");
+            return StatusCode((int)HttpStatusCode.InternalServerError, "Something went wrong.");
+        }
     }
 }
