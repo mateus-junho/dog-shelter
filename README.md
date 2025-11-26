@@ -42,7 +42,6 @@ This third-party API returns a metric height (minimum and maximum). You should c
 
 The average height should be stored together with the dog name and breed.
 
-
 ### Find an available dog by size
 
 A user should be able to find all dogs of a certain size category. The size categories are:
@@ -61,7 +60,7 @@ Cover your code with unit tests as you see fit.
 
 ### Bonus: Find dogs by breed and temperament 
 
-At this point users are able to find dogs by their size. Let's give them the ability to search for dogs by other criteria. There's no need to support multiple filter (e.g. size and breed) in the same request.
+At this point users are able to find dogs by their size. Let's give them the ability to search for dogs by other criteria.
 
 1. Add the capability to filter dogs by their breed.
 2. Add the capability to filter dogs by their temperament. In the example above, requests for a dog with a temperament of "Vigilant" should return Canaan dogs. As you can see in the public dog API, each dog can have several temperaments.

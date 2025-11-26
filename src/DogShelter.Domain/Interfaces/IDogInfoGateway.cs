@@ -1,4 +1,4 @@
-﻿using DogShelter.Domain.Entities;
+﻿using DogShelter.Domain.ValueObjects;
 
 namespace DogShelter.Domain.Interfaces;
 

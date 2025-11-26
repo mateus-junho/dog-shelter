@@ -23,8 +23,8 @@ public class DogRepository : IDogRepository
     {
         return Dogs.Where(d => 
             (size is null || d.GetDogSize() == size) &&
-            (string.IsNullOrWhiteSpace(breed) || string.Equals(d.Breed, breed, StringComparison.OrdinalIgnoreCase)) &&
-            (!temperaments.Any() || temperaments.All(temperament => d.Temperaments.Contains(temperament))))
+            (string.IsNullOrWhiteSpace(breed) || string.Equals(d.Breed.Name, breed, StringComparison.OrdinalIgnoreCase)) &&
+            (!temperaments.Any() || temperaments.All(temperament => d.Breed.Temperament.Contains(temperament))))
             .ToList();
     }
 }

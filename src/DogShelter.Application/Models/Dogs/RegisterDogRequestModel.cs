@@ -1,13 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace DogShelter.Application.Models.Dogs
-{
-    public class RegisterDogRequestModel
-    {
-        [Required]
-        public string name { get; init; }
+namespace DogShelter.Application.Models.Dogs;
 
-        [Required]
-        public string breed { get; init; }
-    }
-}
+public record RegisterDogRequestModel(string Name, string Breed);

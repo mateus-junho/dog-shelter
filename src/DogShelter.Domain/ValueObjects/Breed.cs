@@ -1,14 +1,10 @@
 ﻿using DogShelter.Domain.Exceptions;
 
-namespace DogShelter.Domain.Entities;
+namespace DogShelter.Domain.ValueObjects;
 
-public class Breed(string name, string heightRange, IReadOnlyCollection<string>? temperament)
+public record Breed(string Name, string HeightRange, IReadOnlyCollection<string>? Temperament)
 {
-    public string Name { get; init; } = name;
-
-    public string HeightRange { get; init; } = heightRange;
-
-    public IReadOnlyCollection<string> Temperament { get; init; } = temperament ?? new List<string>();
+    public IReadOnlyCollection<string> Temperament { get; init; } = Temperament ?? new List<string>();
 
     public int GetAverageHeight()
     {

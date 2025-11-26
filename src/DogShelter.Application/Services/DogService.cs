@@ -10,14 +10,14 @@ public class DogService(IDogRepository dogRepository, IDogInfoGateway dogInfoGat
 {
     public async Task RegisterDog(RegisterDogRequestModel requestModel)
     {
-        var breed = await dogInfoGateway.GetBreedByNameAsync(requestModel.breed);
+        var breed = await dogInfoGateway.GetBreedByNameAsync(requestModel.Breed);
 
         if (breed is null)
         {
-            throw new ArgumentException($"Breed '{requestModel.breed}' not found.", nameof(requestModel.breed));
+            throw new ArgumentException($"Breed '{requestModel.Breed}' not found.", nameof(requestModel.Breed));
         }
 
-        Dog dog = new(requestModel.name, breed.Name, breed.GetAverageHeight(), breed.Temperament);
+        Dog dog = new(requestModel.Name, breed);
 
         dogRepository.AddDog(dog);
     }

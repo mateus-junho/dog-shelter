@@ -1,5 +1,5 @@
 ﻿using DogShelter.Data.Gateway.Responses;
-using DogShelter.Domain.Entities;
+using DogShelter.Domain.ValueObjects;
 
 namespace DogShelter.Data.Gateway.Mappers;
 

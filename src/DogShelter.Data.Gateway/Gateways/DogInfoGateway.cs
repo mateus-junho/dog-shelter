@@ -1,8 +1,8 @@
 ﻿using System.Text.Json;
 using DogShelter.Data.Gateway.Mappers;
 using DogShelter.Data.Gateway.Responses;
-using DogShelter.Domain.Entities;
 using DogShelter.Domain.Interfaces;
+using DogShelter.Domain.ValueObjects;
 
 namespace DogShelter.Data.Gateway.Gateways;
 

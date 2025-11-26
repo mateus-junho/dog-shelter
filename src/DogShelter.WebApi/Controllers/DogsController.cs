@@ -1,5 +1,4 @@
-﻿using System.Collections.Generic;
-using System.Net;
+﻿using System.Net;
 using DogShelter.Application.Interfaces;
 using DogShelter.Application.Models.Dogs;
 using DogShelter.Domain.Enums;
@@ -21,7 +20,7 @@ public class DogsController(IDogService dogService, ILogger<DogsController> logg
     {
         try
         {
-            if (string.IsNullOrWhiteSpace(model.name) || string.IsNullOrWhiteSpace(model.breed))
+            if (string.IsNullOrWhiteSpace(model.Name) || string.IsNullOrWhiteSpace(model.Breed))
             {
                 return BadRequest("Invalid dog registration data."); // fail fast validation
             }
