@@ -8,5 +8,5 @@ public interface IDogService
 {
     Task RegisterDog(RegisterDogRequestModel requestModel);
 
-    Task<IReadOnlyCollection<Dog>> GetDogs(DogSize? size, string? breed, IReadOnlyCollection<string> temperaments);
+    Task<IReadOnlyCollection<GetDogsResponseModel>> GetDogs(DogSize? size, string? breed, IReadOnlyCollection<string> temperaments);
 }

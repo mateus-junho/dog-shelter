@@ -1,8 +1,5 @@
-﻿namespace DogShelter.Application.Models.Dogs;
+﻿using DogShelter.Domain.Enums;
 
-public class GetDogsResponseModel
-{
-    public string Name { get; init; }
+namespace DogShelter.Application.Models.Dogs;
 
-    public string Breed { get; init; }
-}
+public record GetDogsResponseModel(Guid Id, string Name, string Breed, decimal AverageHeight, DogSize Size);

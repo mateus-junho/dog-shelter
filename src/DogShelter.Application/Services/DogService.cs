@@ -1,4 +1,5 @@
 ﻿using DogShelter.Application.Interfaces;
+using DogShelter.Application.Mappers;
 using DogShelter.Application.Models.Dogs;
 using DogShelter.Domain.Entities;
 using DogShelter.Domain.Enums;
@@ -22,7 +23,7 @@ public class DogService(IDogRepository dogRepository, IDogInfoGateway dogInfoGat
         dogRepository.AddDog(dog);
     }
 
-    public async Task<IReadOnlyCollection<Dog>> GetDogs(DogSize? size, string? breed, IReadOnlyCollection<string> temperaments)
+    public async Task<IReadOnlyCollection<GetDogsResponseModel>> GetDogs(DogSize? size, string? breed, IReadOnlyCollection<string> temperaments)
     {
         if (!string.IsNullOrWhiteSpace(breed))
         {
@@ -30,12 +31,14 @@ public class DogService(IDogRepository dogRepository, IDogInfoGateway dogInfoGat
 
             if (breedInfo is null)
             {
-                return new List<Dog>();
+                return new List<GetDogsResponseModel>();
             }
 
             breed = breedInfo.Name; // Normalize breed name to the one used in the repository
         }
 
-        return dogRepository.GetDogs(size, breed, temperaments);
+        var dogs = dogRepository.GetDogs(size, breed, temperaments);
+
+        return dogs.ToResponseModel();
     }
 }

@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36327.8
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11222.15 d18.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DogShelter.WebApi", "DogShelter.WebApi\DogShelter.WebApi.csproj", "{547B5DC1-4EDC-4C8B-89E0-2ECACAE311D9}"
 EndProject
@@ -16,6 +16,8 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DogShelter.Domain.Tests", "Tests\DogShelter.Domain.Tests\DogShelter.Domain.Tests.csproj", "{8F874930-0C33-4B35-A032-EECF314BC4B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DogShelter.Application.Tests", "Tests\DogShelter.Application.Tests\DogShelter.Application.Tests.csproj", "{EB58F9AA-9C07-40D8-B7B9-3168E64AFDF5}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -47,12 +49,17 @@ Global
 		{8F874930-0C33-4B35-A032-EECF314BC4B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8F874930-0C33-4B35-A032-EECF314BC4B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8F874930-0C33-4B35-A032-EECF314BC4B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EB58F9AA-9C07-40D8-B7B9-3168E64AFDF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB58F9AA-9C07-40D8-B7B9-3168E64AFDF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB58F9AA-9C07-40D8-B7B9-3168E64AFDF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB58F9AA-9C07-40D8-B7B9-3168E64AFDF5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{8F874930-0C33-4B35-A032-EECF314BC4B7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{EB58F9AA-9C07-40D8-B7B9-3168E64AFDF5} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {D179B158-CDC9-4366-BAC6-D9EBBA342D82}
